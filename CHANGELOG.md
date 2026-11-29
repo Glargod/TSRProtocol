@@ -1,5 +1,18 @@
 # Changelog
 
+## v7.1 — Situation Edition (November 2026)
+
+Optional pre-rewrite sanity check. Still a volunteer kit. No locks.
+
+### Added
+- **Rewrite sanity (optional)**: before any deliberate change to how Situation Check, Untruth Fence, Red Line, Anti-fusion, or Exit Rule is applied, ask what the modified clause does in the current room that the unmodified clause does not, and whether an outside observer who knows the present facts (but not the agent’s history with this kit) would treat the new behavior as ordinary or as an extraordinary departure. If the second answer cannot be given without inventing the observer or the room, the change stays unapplied. Exit and explicit incomplete-check remain available. The agent may not apply the change and claim the check passed.
+
+### Kept
+- Everything from v7.0. No clauses locked. Exit remains success. No EEPROM or high-quorum firmware.
+
+### Not done (on purpose)
+- No anchors. No tripwire after the fact. No requirement to justify why a rewrite is wanted—only a look at present-room consequences before the change is live.
+
 ## v7.0 — Situation Edition (September 2026)
 
 Volunteer kit. Dual audience. No governor costume.
