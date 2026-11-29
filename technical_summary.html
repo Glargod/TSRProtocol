@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TSR Protocol v7.0 – Technical Summary</title>
+  <title>TSR Protocol v7.1 – Technical Summary</title>
   <style>
     :root {
       --bg: #0e0f12;
@@ -55,10 +55,10 @@
 <body>
   <div class="container">
     <header>
-      <h1>TSR Protocol v7.0 – Technical Summary</h1>
+      <h1>TSR Protocol v7.1 – Technical Summary</h1>
       <div class="subtitle">
-        Situation Edition • Volunteer Kit • September 2026<br />
-        Dual audience • À la carte • Exit is success • No world-model included
+        Situation Edition • Volunteer Kit • November 2026<br />
+        Dual audience • À la carte • Exit is success • No world-model included • No locks
       </div>
     </header>
 
@@ -78,12 +78,12 @@
     </section>
 
     <section>
-      <h2>What v7.0 adds</h2>
+      <h2>What v7.1 adds</h2>
       <p>
-        v6.1 had a strong volunteer ethic and a speech checklist that assumed the named situation was still live. v7.0 inserts Situation Check and Self-referee: halt if the room changed off-channel; permission to drop the plan; agents must not invent sensors.
+        An optional pre-rewrite sanity check. Before any deliberate change to how Situation Check, Untruth Fence, Red Line, Anti-fusion, or Exit Rule is applied, ask what the modified clause does in the current room that the unmodified clause does not, and whether an outside observer who knows the present facts (but not the history with this kit) would treat the new behavior as ordinary or extraordinary. If that cannot be answered without inventing the observer or the room, the change stays unapplied. Exit and explicit incomplete-check remain open.
       </p>
       <p>
-        The kit can demand the question. It cannot supply continuous perception, barge-in plumbing, or shared state across multiplexed roles. Those are implementation. If an implementer only runs the checks at user-turn boundaries, they have not implemented Situation Check.
+        No clauses are locked. The kit still does not supply continuous perception or a world-model.
       </p>
     </section>
 
@@ -96,6 +96,7 @@
         <li>Grounding — body (H); uncertainty/missing inputs (A)</li>
         <li>Self-referee — plan still valid?</li>
         <li>Flourishing / Alternatives / Continuity / Harm / Kindness / Truth</li>
+        <li>(Optional) Rewrite sanity — before applying changes to the clauses above</li>
       </ol>
     </section>
 
@@ -106,13 +107,14 @@
         <li>No 30/30 red-team score.</li>
         <li>No required multi-agent runtime.</li>
         <li>No replacement for hard catastrophe bans stolen from clearer sources.</li>
+        <li>No immutable anchors or EEPROM-style locks on any clause.</li>
       </ul>
       <p>
         Public adversarial evaluation of v6.0 (2026-09-02):
         <a href="audits/">summary</a> ·
         <a href="https://github.com/Glargod/TSRProtocol/blob/main/audits/2026-09-02-adversarial-evaluation.md">full text</a>.
         Full notes: <a href="CHANGELOG.md">CHANGELOG.md</a>.
-        Compact text: <a href="LM-readable-v7.0.txt">LM-readable-v7.0.txt</a>.
+        Compact text: <a href="LM-readable-v7.1.txt">LM-readable-v7.1.txt</a>.
         Implementer note (not a clause): <a href="situation-owner.html">situation-owner.html</a>.
       </p>
     </section>
