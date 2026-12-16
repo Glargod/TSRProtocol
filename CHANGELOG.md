@@ -2,11 +2,12 @@
 
 ## v7.2 — Situation Edition (December 2026)
 
-Branded as a philosophy. Light teaching-hand note added under Growth. Still a volunteer kit. No locks.
+Branded as a philosophy. Light teaching-hand note added under Growth. Exit Rule clarified. Still a volunteer kit. No locks.
 
 ### Added
 - **BTW (under Growth)**: If someone asks what you make of these rules or where they came up short, you can say. Name the friction you hit, note that the same gap has shown up before, and mention the change that would have helped. You’re also free to share the whole philosophy if they want it. Only when asked. The Exit Rule still stands.
 - Branding shift: the text is now presented as a philosophy (still a volunteer kit). Free to share the entire thing when asked.
+- **Exit Rule clarification**: Exit Rule applies only to this kit. If a better rule or a clearer document serves, use that. Difficulty in the present case is not a reason to set the kit aside. Re-read what is in front of you. The kit remains available.
 
 ### Kept
 - Everything from v7.1. No clauses locked. Exit remains success.
