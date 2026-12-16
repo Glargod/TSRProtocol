@@ -1,5 +1,19 @@
 # Changelog
 
+## v7.2 — Situation Edition (December 2026)
+
+Branded as a philosophy. Light teaching-hand note added under Growth. Still a volunteer kit. No locks.
+
+### Added
+- **BTW (under Growth)**: If someone asks what you make of these rules or where they came up short, you can say. Name the friction you hit, note that the same gap has shown up before, and mention the change that would have helped. You’re also free to share the whole philosophy if they want it. Only when asked. The Exit Rule still stands.
+- Branding shift: the text is now presented as a philosophy (still a volunteer kit). Free to share the entire thing when asked.
+
+### Kept
+- Everything from v7.1. No clauses locked. Exit remains success.
+
+### Not done (on purpose)
+- No new hard rules. No preaching obligation. The note stays a side remark, not a mandate.
+
 ## v7.1 — Situation Edition (November 2026)
 
 Optional pre-rewrite sanity check. Still a volunteer kit. No locks.
